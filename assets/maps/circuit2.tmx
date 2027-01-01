@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.8" tiledversion="1.8.2" orientation="orthogonal" renderorder="right-down" width="25" height="15" tilewidth="128" tileheight="128" infinite="0" nextlayerid="9" nextobjectid="34">
+ <properties>
+  <property name="finishMargin" type="float" value="40"/>
+  <property name="totalLaps" type="int" value="1"/>
+ </properties>
+ <tileset firstgid="1" name="sand" tilewidth="448" tileheight="256" tilecount="143" columns="0">
+  <grid orientation="orthogonal" width="1" height="1"/>
+  <tile id="0">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand01.png"/>
+  </tile>
+  <tile id="1">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand02.png"/>
+  </tile>
+  <tile id="2">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand03.png"/>
+  </tile>
+  <tile id="3">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand04.png"/>
+  </tile>
+  <tile id="4">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand05.png"/>
+  </tile>
+  <tile id="5">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand06.png"/>
+  </tile>
+  <tile id="6">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand07.png"/>
+  </tile>
+  <tile id="7">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand08.png"/>
+  </tile>
+  <tile id="8">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand09.png"/>
+  </tile>
+  <tile id="9">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand10.png"/>
+  </tile>
+  <tile id="10">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand11.png"/>
+  </tile>
+  <tile id="11">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand12.png"/>
+  </tile>
+  <tile id="12">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand13.png"/>
+  </tile>
+  <tile id="13">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand/land_sand14.png"/>
+  </tile>
+  <tile id="14">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand01.png"/>
+  </tile>
+  <tile id="15">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand02.png"/>
+  </tile>
+  <tile id="16">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand03.png"/>
+  </tile>
+  <tile id="17">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand04.png"/>
+  </tile>
+  <tile id="18">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand05.png"/>
+  </tile>
+  <tile id="19">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand06.png"/>
+  </tile>
+  <tile id="20">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand07.png"/>
+  </tile>
+  <tile id="21">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand08.png"/>
+  </tile>
+  <tile id="22">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand09.png"/>
+  </tile>
+  <tile id="23">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand10.png"/>
+  </tile>
+  <tile id="24">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand11.png"/>
+  </tile>
+  <tile id="25">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand12.png"/>
+  </tile>
+  <tile id="26">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand13.png"/>
+  </tile>
+  <tile id="27">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand14.png"/>
+  </tile>
+  <tile id="28">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand15.png"/>
+  </tile>
+  <tile id="29">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand16.png"/>
+  </tile>
+  <tile id="30">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand17.png"/>
+  </tile>
+  <tile id="31">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand18.png"/>
+  </tile>
+  <tile id="32">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand19.png"/>
+  </tile>
+  <tile id="33">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand20.png"/>
+  </tile>
+  <tile id="34">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand21.png"/>
+  </tile>
+  <tile id="35">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand22.png"/>
+  </tile>
+  <tile id="36">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand23.png"/>
+  </tile>
+  <tile id="37">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand24.png"/>
+  </tile>
+  <tile id="38">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand25.png"/>
+  </tile>
+  <tile id="39">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand26.png"/>
+  </tile>
+  <tile id="40">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand27.png"/>
+  </tile>
+  <tile id="41">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand28.png"/>
+  </tile>
+  <tile id="42">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand29.png"/>
+  </tile>
+  <tile id="43">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand30.png"/>
+  </tile>
+  <tile id="44">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand31.png"/>
+  </tile>
+  <tile id="45">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand32.png"/>
+  </tile>
+  <tile id="46">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand33.png"/>
+  </tile>
+  <tile id="47">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand34.png"/>
+  </tile>
+  <tile id="48">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand35.png"/>
+  </tile>
+  <tile id="49">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand36.png"/>
+  </tile>
+  <tile id="50">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand37.png"/>
+  </tile>
+  <tile id="51">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand38.png"/>
+  </tile>
+  <tile id="52">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand39.png"/>
+  </tile>
+  <tile id="53">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand40.png"/>
+  </tile>
+  <tile id="54">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand41.png"/>
+  </tile>
+  <tile id="55">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand42.png"/>
+  </tile>
+  <tile id="56">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand43.png"/>
+  </tile>
+  <tile id="57">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand44.png"/>
+  </tile>
+  <tile id="58">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand45.png"/>
+  </tile>
+  <tile id="59">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand46.png"/>
+  </tile>
+  <tile id="60">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand47.png"/>
+  </tile>
+  <tile id="61">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand48.png"/>
+  </tile>
+  <tile id="62">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand49.png"/>
+  </tile>
+  <tile id="63">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand50.png"/>
+  </tile>
+  <tile id="64">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand51.png"/>
+  </tile>
+  <tile id="65">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand52.png"/>
+  </tile>
+  <tile id="66">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand53.png"/>
+  </tile>
+  <tile id="67">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand54.png"/>
+  </tile>
+  <tile id="68">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand55.png"/>
+  </tile>
+  <tile id="69">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand56.png"/>
+  </tile>
+  <tile id="70">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand57.png"/>
+  </tile>
+  <tile id="71">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand58.png"/>
+  </tile>
+  <tile id="72">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand59.png"/>
+  </tile>
+  <tile id="73">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand60.png"/>
+  </tile>
+  <tile id="74">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand61.png"/>
+  </tile>
+  <tile id="75">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand62.png"/>
+  </tile>
+  <tile id="76">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand63.png"/>
+  </tile>
+  <tile id="77">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand64.png"/>
+  </tile>
+  <tile id="78">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand65.png"/>
+  </tile>
+  <tile id="79">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand66.png"/>
+  </tile>
+  <tile id="80">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand67.png"/>
+  </tile>
+  <tile id="81">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand68.png"/>
+  </tile>
+  <tile id="82">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand69.png"/>
+  </tile>
+  <tile id="83">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand70.png"/>
+  </tile>
+  <tile id="84">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand71.png"/>
+  </tile>
+  <tile id="85">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand72.png"/>
+  </tile>
+  <tile id="86">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand73.png"/>
+  </tile>
+  <tile id="87">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand74.png"/>
+  </tile>
+  <tile id="88">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand75.png"/>
+  </tile>
+  <tile id="89">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand76.png"/>
+  </tile>
+  <tile id="90">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand77.png"/>
+  </tile>
+  <tile id="91">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand78.png"/>
+  </tile>
+  <tile id="92">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand79.png"/>
+  </tile>
+  <tile id="93">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand80.png"/>
+  </tile>
+  <tile id="94">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand81.png"/>
+  </tile>
+  <tile id="95">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand82.png"/>
+  </tile>
+  <tile id="96">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand83.png"/>
+  </tile>
+  <tile id="97">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand84.png"/>
+  </tile>
+  <tile id="98">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand85.png"/>
+  </tile>
+  <tile id="99">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand86.png"/>
+  </tile>
+  <tile id="100">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand87.png"/>
+  </tile>
+  <tile id="101">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand88.png"/>
+  </tile>
+  <tile id="102">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand89.png"/>
+  </tile>
+  <tile id="103">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Tiles/Sand road/road_sand90.png"/>
+  </tile>
+  <tile id="105">
+   <image width="165" height="99" source="../kenney_racing-pack/PNG/Objects/arrow_white.png"/>
+  </tile>
+  <tile id="106">
+   <image width="165" height="99" source="../kenney_racing-pack/PNG/Objects/arrow_yellow.png"/>
+  </tile>
+  <tile id="107">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/barrel_blue.png"/>
+  </tile>
+  <tile id="108">
+   <image width="70" height="48" source="../kenney_racing-pack/PNG/Objects/barrel_blue_down.png"/>
+  </tile>
+  <tile id="109">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/barrel_red.png"/>
+  </tile>
+  <tile id="110">
+   <image width="70" height="48" source="../kenney_racing-pack/PNG/Objects/barrel_red_down.png"/>
+  </tile>
+  <tile id="111">
+   <image width="210" height="62" source="../kenney_racing-pack/PNG/Objects/barrier_red.png"/>
+  </tile>
+  <tile id="112">
+   <image width="210" height="62" source="../kenney_racing-pack/PNG/Objects/barrier_red_race.png"/>
+  </tile>
+  <tile id="113">
+   <image width="210" height="62" source="../kenney_racing-pack/PNG/Objects/barrier_white.png"/>
+  </tile>
+  <tile id="114">
+   <image width="210" height="62" source="../kenney_racing-pack/PNG/Objects/barrier_white_race.png"/>
+  </tile>
+  <tile id="115">
+   <image width="46" height="44" source="../kenney_racing-pack/PNG/Objects/cone_down.png"/>
+  </tile>
+  <tile id="116">
+   <image width="45" height="44" source="../kenney_racing-pack/PNG/Objects/cone_straight.png"/>
+  </tile>
+  <tile id="117">
+   <image width="160" height="64" source="../kenney_racing-pack/PNG/Objects/lights.png"/>
+  </tile>
+  <tile id="118">
+   <image width="98" height="235" source="../kenney_racing-pack/PNG/Objects/light_white.png"/>
+  </tile>
+  <tile id="119">
+   <image width="98" height="235" source="../kenney_racing-pack/PNG/Objects/light_yellow.png"/>
+  </tile>
+  <tile id="120">
+   <image width="109" height="95" source="../kenney_racing-pack/PNG/Objects/oil.png"/>
+  </tile>
+  <tile id="121">
+   <image width="89" height="72" source="../kenney_racing-pack/PNG/Objects/rock1.png"/>
+  </tile>
+  <tile id="122">
+   <image width="73" height="68" source="../kenney_racing-pack/PNG/Objects/rock2.png"/>
+  </tile>
+  <tile id="123">
+   <image width="87" height="67" source="../kenney_racing-pack/PNG/Objects/rock3.png"/>
+  </tile>
+  <tile id="124">
+   <image width="60" height="192" source="../kenney_racing-pack/PNG/Objects/skidmark_long_1.png"/>
+  </tile>
+  <tile id="125">
+   <image width="60" height="192" source="../kenney_racing-pack/PNG/Objects/skidmark_long_2.png"/>
+  </tile>
+  <tile id="126">
+   <image width="76" height="192" source="../kenney_racing-pack/PNG/Objects/skidmark_long_3.png"/>
+  </tile>
+  <tile id="127">
+   <image width="60" height="16" source="../kenney_racing-pack/PNG/Objects/skidmark_short_1.png"/>
+  </tile>
+  <tile id="128">
+   <image width="60" height="16" source="../kenney_racing-pack/PNG/Objects/skidmark_short_2.png"/>
+  </tile>
+  <tile id="129">
+   <image width="76" height="16" source="../kenney_racing-pack/PNG/Objects/skidmark_short_3.png"/>
+  </tile>
+  <tile id="130">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Objects/tent_blue.png"/>
+  </tile>
+  <tile id="131">
+   <image width="256" height="256" source="../kenney_racing-pack/PNG/Objects/tent_blue_large.png"/>
+  </tile>
+  <tile id="132">
+   <image width="128" height="128" source="../kenney_racing-pack/PNG/Objects/tent_red.png"/>
+  </tile>
+  <tile id="133">
+   <image width="256" height="256" source="../kenney_racing-pack/PNG/Objects/tent_red_large.png"/>
+  </tile>
+  <tile id="134">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/tires_red.png"/>
+  </tile>
+  <tile id="135">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/tires_red_alt.png"/>
+  </tile>
+  <tile id="136">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/tires_white.png"/>
+  </tile>
+  <tile id="137">
+   <image width="56" height="56" source="../kenney_racing-pack/PNG/Objects/tires_white_alt.png"/>
+  </tile>
+  <tile id="138">
+   <image width="214" height="212" source="../kenney_racing-pack/PNG/Objects/tree_large.png"/>
+  </tile>
+  <tile id="139">
+   <image width="141" height="141" source="../kenney_racing-pack/PNG/Objects/tree_small.png"/>
+  </tile>
+  <tile id="140">
+   <image width="448" height="223" source="../kenney_racing-pack/PNG/Objects/tribune_empty.png"/>
+  </tile>
+  <tile id="141">
+   <image width="448" height="223" source="../kenney_racing-pack/PNG/Objects/tribune_full.png"/>
+  </tile>
+  <tile id="142">
+   <image width="448" height="144" source="../kenney_racing-pack/PNG/Objects/tribune_overhang_red.png"/>
+  </tile>
+  <tile id="143">
+   <image width="448" height="144" source="../kenney_racing-pack/PNG/Objects/tribune_overhang_striped.png"/>
+  </tile>
+ </tileset>
+ <tileset firstgid="145" name="decor" tilewidth="1" tileheight="1" tilecount="0" columns="0"/>
+ <layer id="1" name="Tile Layer 1" width="25" height="15">
+  <data encoding="csv">
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+</data>
+ </layer>
+ <layer id="3" name="bordure" width="25" height="15">
+  <data encoding="csv">
+14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+</data>
+ </layer>
+ <layer id="4" name="depart" width="25" height="15">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+53,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,15,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,91,0,
+87,90,71,0,0,103,102,102,102,102,102,102,102,102,102,102,102,102,102,102,102,17,0,101,0,
+0,0,0,0,0,91,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,101,0,
+0,0,0,0,0,91,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,101,0,
+0,0,0,0,0,91,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,101,0,
+0,0,0,0,0,49,102,102,102,102,102,102,102,102,15,0,0,0,0,0,0,101,0,101,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,0,0,0,0,0,101,0,101,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,0,0,0,0,0,91,0,101,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,0,103,104,104,66,84,0,101,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,0,101,104,104,104,104,0,101,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,0,0,101,0,0,0,100,0,101,0,
+53,102,102,102,102,102,102,102,102,102,102,102,102,90,51,0,0,49,102,102,102,102,102,51,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="6" name="collision" width="25" height="15" visible="0">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,
+1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,0,
+1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,
+1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,0,1,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0,1,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,0,1,1,1,1,1,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,0,1,1,1,1,1,0,1,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <objectgroup id="7" name="entites" visible="0">
+  <object id="1" name="depart" type="playerCar " x="50" y="161" width="52" height="27">
+   <properties>
+    <property name="angle" type="float" value="0"/>
+    <property name="maxSpeed" type="float" value="320"/>
+   </properties>
+  </object>
+  <object id="5" name="enemy1" type="enemyCar" x="40" y="202" width="62" height="24">
+   <properties>
+    <property name="angle" type="float" value="0"/>
+    <property name="maxSpeed" type="float" value="260"/>
+   </properties>
+  </object>
+  <object id="8" name="cp1" type="checkpoint" x="3022" y="277" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="1"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="23" name="cp3" type="checkpoint" x="2995.33" y="1671.83" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="2"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="24" name="cp4" type="checkpoint" x="2230" y="1647.83" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="3"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="26" name="cp5" type="checkpoint" x="2266" y="1333.17" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="4"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="27" name="cp6" type="checkpoint" x="2720.67" y="1290.5" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="5"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="28" name="cp7" type="checkpoint" x="2720.67" y="441.167" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="6"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="29" name="cp8" type="checkpoint" x="714" y="449.167" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="7"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="30" name="cp9" type="checkpoint" x="708.667" y="937.167" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="8"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="31" name="cp10" type="checkpoint" x="1819.33" y="949.167" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="9"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="32" name="cp11" type="checkpoint" x="1794" y="1681.17" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="false"/>
+    <property name="order" type="int" value="10"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+  <object id="33" name="arrivée" type="checkpoint" x="51.3333" y="1703.83" width="28" height="59">
+   <properties>
+    <property name="isFinish" type="bool" value="true"/>
+    <property name="order" type="int" value="11"/>
+    <property name="radius" type="float" value="150"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="8" name="decor" width="25" height="15">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+116,0,0,133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,
+0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+139,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,121,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,139,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,0,121,0,0,0,0,0,0,0,0,
+139,0,132,0,0,0,0,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,121,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+</map>
