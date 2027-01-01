@@ -10,14 +10,12 @@ Jeu de course 2D vu de dessus, écrit en Java avec LibGDX. Le joueur affronte un
 
 Prérequis :un JDK et une connexion Internet au premier lancement, pour télécharger Gradle et LibGDX.
 
-```bash
-git clone LIEN_DU_DEPOT
-cd Crazy_kart
- ./gradlew lwjgl3:run      # Linux et macOS
- .\gradlew.bat lwjgl3:run     # Windows
+Action
+Lancer avec le script	./run.sh -- Linux / macOS
+.\run.bat --Windows
 ```
 
- Action/ Commande 
+ Action/ Commande avec linux et macOS
 | Lancer sans le script | `./gradlew lwjgl3:run` |
 | Compiler sans lancer | `./gradlew build` |
 
