@@ -3,7 +3,7 @@
 Jeu de course 2D vu de dessus, écrit en Java avec LibGDX. Le joueur affronte une voiture pilotée par l'ordinateur et doit franchir la ligne d'arrivée en premier. Les circuits sont créés avec l'éditeur Tiled et chargés par le moteur du jeu.
 
 - **Auteurs :Moudjibath soumanou
-- **Dépôt Git :** À COMPLÉTER
+- **Dépôt Git : https://github.com/Moudji03/Crazy_kart
 - **Formation :** LICENCE Informatique, Université Côte d'Azur, 2026-2027
 
 ## Lancer le jeu
